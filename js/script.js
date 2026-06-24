@@ -90,8 +90,8 @@ const handleFormSubmit = (event) => {
 
   if (!name) {
     errors.push('Full name is required.');
-  } else if (name.length < 3) {
-    errors.push('Please enter your full name.');
+  } else if (name.length < 6) {
+    errors.push('Please enter your full name (at least 6 characters).');
   }
 
   if (!email) {
@@ -111,7 +111,7 @@ const handleFormSubmit = (event) => {
   if (!description) {
     errors.push('Project description is required.');
   } else if (description.length < 20) {
-    errors.push('Please provide a more detailed project description.');
+    errors.push('Please provide a more detailed project description (at least 20 characters).');
   }
 
   if (!contactMethod) {
